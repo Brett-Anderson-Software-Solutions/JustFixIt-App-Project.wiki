@@ -334,7 +334,8 @@ https://sites.google.com/site/profvanselow/success/research
 
 
 
-*Vision and Scope Document:
+
+* Vision and Scope Document:
   
   * Business requirements
     * Primary benefits
