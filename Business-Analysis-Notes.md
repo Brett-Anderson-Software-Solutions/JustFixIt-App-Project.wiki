@@ -2,6 +2,9 @@
 
 The BRS defines the problem or opportunity of the business (and its stakeholders), the solution space, and potential solutions to the problem or opportunity within an organization.
 
+# My Business Analysis
+https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/blob/5f8b95a2dcb7e830dcefd9f950688d6e90d5b972/Business%20Analysis.md
+
 
 
 # Reading Notes
