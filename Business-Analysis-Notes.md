@@ -1,6 +1,6 @@
 # Business Requirements Specification (BRS)
 
-The BRS is a 
+The BRS defines the problem or opportunity of the business (and its stakeholders), the solution space, and potential solutions to the problem or opportunity within an organization.
 
 
 
@@ -369,3 +369,11 @@ https://sites.google.com/site/profvanselow/success/research
     * Training
 
   
+
+
+
+# My Business Analysis
+
+* Before creating the BRS, I met with the owner of JustFixIt to discuss the needs of the business. I elicited business needs from my sponsor and discussed the overall vision of the company. I obtained formal business documents from my sponsor in order to complete the BRS effectively. I also performed research into the company's history and recent projects to gain a better understanding of the business operations and objectives.
+
+
