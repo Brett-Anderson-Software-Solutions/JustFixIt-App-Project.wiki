@@ -184,7 +184,7 @@ https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686
 
 
 
-An Introduction to Business Analysis and the Business Analyst Process Framework
+## An Introduction to Business Analysis and the Business Analyst Process Framework
 https://www.bridging-the-gap.com/business-analysis-process/
 
 
@@ -211,5 +211,160 @@ https://www.bridging-the-gap.com/business-analysis-process/
 
 
 
+
+## Research / Information Literacy
+https://sites.google.com/site/profvanselow/success/research
+
+
+* Identify credible information from multiple sources.
+* Return to hypothesis regularly during research.
+* Brainstorm resources that would help.
+* Compile a list of reliable sources for future research.
+* Evaluate credibility.
+* Differing viewpoints.
+* Academic databases.
+
+
+
+
+
+## "Software Requirements" Weigers book Ch. 4 The business analyst
+(Text source, no hyperlink available)
+
+
+* Tasks of the BA: 
+
+  * Define business requirements 
+
+  * Plan the requirements approach 
+
+  * Identify project stakeholders and user classes 
+
+  * Elicit requirements 
+
+  * Analyze requirements 
+
+  * Document requirements 
+
+  * Communicate requirements 
+
+  * Lead requirements validation 
+
+  * Facilitate requirements prioritization
+
+  * Manage requirements 
+
+ 
+
+ 
+
+* Essential Analyst Skills: 
+
+  * Listening skills 
+
+  * Interviewing and questioning skills 
+
+  * Thinking on your feet 
+
+  * Analytical skills 
+
+  * Systems thinking skills 
+
+  * Learning skills 
+
+  * Facilitation skills 
+
+  * Leadership skills 
+
+  * Observational skills 
+
+  * Communication skills 
+
+  * Organizational skills 
+
+  * Modeling skills 
+
+  * Interpersonal skills 
+
+  * Creativity 
+
+ 
+
+
+* Agile teams have a Product Owner who performs some of the tasks of the BA but some teams have a separate BA role. 
+
+
+
+
+
+
+
+## "Software Requirements" Weigers book Ch. 5 Establishing the business requirements
+(Text source, no hyperlink available)
+
+
+* Vision = The ultimate product in its final form. 
+
+
+* Scope = portion of the ultimate product vision that the current project or iteration will address. 
+
+ 
+* Appendix C example Vision and Scope Document 
+ 
+
+* Page 82 Vision and Scope Document template 
+
+
+* Page 86 example business objectives model 
+
+
+* Page 87 Vision Statement template 
+
+
+* Page 93 Context Diagram 
+
+
+* Page 94 Ecosystem Map 
+
+
+* Page 95 Feature Tree 
+
+
+* Page 96 Event List 
+
+
+
+*Vision and Scope Document:
+  
+  * Business requirements
+    * Primary benefits
+  * Background
+    * Rationale/context
+  * Business Opportunity
+    * Problem being solved
+  * Business Objectives
+    * Quantify benefits so they can be measured
+  * Success Metrics
+  * Vision Statement
+    * Long-term purpose/intent
+  * Business Risks
+  * Business Assumptions and Dependencies
+    * External factors
+    * Identify business assumptions
+  * Scope and Limitations
+    * Which part of the vision to be implemented in this iteration
+  * Major Features
+  * Scope of Initial Release
+  * Scope of Subsequent Releases
+  * Limitations and Exclusions
+  * Business Context
+  * Stakeholder Profiles
+  * Project Priorities
+    * Constraints
+    * Drivers
+    * Degrees of Freedom
+  * Deployment Considerations
+    * User access
+    * Training
 
   
