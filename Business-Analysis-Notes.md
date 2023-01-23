@@ -377,3 +377,13 @@ https://sites.google.com/site/profvanselow/success/research
 * Before creating the BRS, I met with the owner of JustFixIt to discuss the needs of the business. I elicited business needs from my sponsor and discussed the overall vision of the company. I obtained formal business documents from my sponsor in order to complete the BRS effectively. I also performed research into the company's history and recent projects to gain a better understanding of the business operations and objectives.
 
 
+***
+
+
+* I am able to efficiently identify and collect credible, reliable information from a variety of sources. I can also reliably evaluate the credibility of sources before citing them. I am able to effectively keep the research hypothesis in mind while searching through sources to refine my search. I know where to look to find reliable information on a variety of topics when conducting research. I am able to identify and effectively include different views on a topic when presenting arguments.
+
+
+***
+
+
+* I am able to readily source information as necessary when developing new products. I can effectively learn new concepts quickly through reading books as well as online courses and lectures. This way, I am able to continually increase my knowledge of software systems. I can also, through effective note-taking strategies and comprehension activities, apply new knowledge effectively to my current projects. I am confident in my ability to overcome any obstacle I encounter in the field, as I am able to learn quickly and adapt as needed to provide meaningful software solutions to my clients.
