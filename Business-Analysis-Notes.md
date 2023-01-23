@@ -16,7 +16,7 @@ https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
 
 * Business or Mission Needs --> Business or Mission Requirements. 
 
-* MA and the terms ConOps and OpsCon = How a system is intended to operate, as well as how the major operations or operational scenarios are intended to be performed. They take into account the strategic, operational, and tactical aspects of the identified scenarios 
+* MA and the terms ConOps and OpsCon = How a system is intended to operate, as well as how the major operations or operational scenarios are intended to be performed. They take into account the strategic, operational, and tactical aspects of the identified scenarios.
 
 * The ConOps, at the organization level, addresses the leadership's intended way of operating the organization. It may refer to the use of one or more systems (as black boxes) to forward the organization's goals and objectives. The ConOps document describes the organization's assumptions or intent in regard to an overall operation or series of operations within the business in regards to the system to be developed, existing systems, and possible future systems. 
 
@@ -31,9 +31,9 @@ https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
 
   * Review and understand the enterprise mission, vision, and ConOps. 
 
-  * Identify and define any gaps and opportunities related to future evolution of the strategy:  
+  * Identify and define any gaps and opportunities related to future evolution of the strategy.  
 
-  * Examine and evaluate the solution space:  
+  * Examine and evaluate the solution space.  
         
   * Perform appropriate modeling, simulation, and analytical techniques to understand the feasibility and value of the alternative candidate solutions. 
 
