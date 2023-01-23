@@ -1,3 +1,3 @@
-# Welcome to the JustFixIt-App-Project wiki!
+# Welcome to the JustFixIt App Project wiki!
 
-This is a placeholder page for the site.
+## Please see the Business Analysis page for more information.
