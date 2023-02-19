@@ -71,4 +71,42 @@ Requirements should have the following attributes associated with them. They sho
 
 # Sample Requirement Statement
 
-a
+When a user submits the Estimate Request Form, the system shall deliver the request to the business owner within 1 minute.
+
+
+## Characteristics of this Individual Requirement
+
+* **Necessary:** This requirement defines an essential capability to the system as if the estimate requests are not delivered to the business owner, there will be a deficiency in the system as a whole.
+
+* **Appropriate:** This requirement uses an appropriate amount of detail and abstraction and does not inflict any architecture or design constraints on the system.
+
+* **Unambiguous:** This requirement is stated simply and concisely, and can be interpreted in only one way.
+
+* **Complete:** This requirement includes all necessary information to understand it and completely describes the associated system behavior.
+
+* **Singular:** This requirement describes one specific behavior or function of the system and cannot be broken down further into separate requirements.
+
+* **Feasible:** This requirement can be implemented within established constraints as the condition can be easily met with many architectures and designs with low cost and man hours.
+
+* **Verifiable:** This requirement is able to be tested on the grounds that the request is successfully delivered within the allotted time (1 minute), therefore making it measurable as well.
+
+* **Correct:** This requirement accurately represents the need of the system for estimate requests to be delivered from users to the business owner.
+
+* **Conforming:** This requirement uses approved standard keywords and syntax as defined in 29148-2018 5.2.4: Requirements Construct.
+
+
+## Requirements Language Criteria
+
+This requirement clearly states what behavior is needed out of the system and does not include any design or architecture considerations or constraints. The requirement does not specify how the behavior should be implemented, it only specifies what should be done by the system. There are no vague, general, ambiguous, or unbounded terms used in the requirement as defined in 29148-2018 5.2.7: Requirement Language Criteria.
+
+
+## Requirements Attributes
+
+* **Identification:** Estimate_Request.Submit
+
+* **Stakeholder Priority:**
+  * Scale: 1-5. 1 = Highest Priority. 5 = Lowest Priority
+  * Priority Rating: 1
+  * Status Value: 0%
+
+* **Type:** This requirement is a product requirement as it specifies specific behavior that the software product should exhibit, and does not include any information about the process developers should take to implement this behavior. This requirement is also a functional requirement as it describes a specific behavior of one aspect of the system and is directly testable for its intended result.
