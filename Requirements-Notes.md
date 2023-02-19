@@ -31,7 +31,7 @@ A functional requirement describes the actual behavior of a specific aspect of t
 
 Requirements should be composed using explicit syntax and should include very specific attributes. Requirements should include the subject, measurable conditions, actions, constraints, and assumptions. The requirements should be verifiable through direct testing or measurement and should satisfy a single stakeholder concern. Requirements should use specific keywords to make them easily identifiable such as "shall" for mandatory binding provisions. Requirements should follow a specific template or structure in the following order: condition, subject, action, object, constraint of action or alternatively subject, action, constraint of action. Conditions provide the quantifiable and measurable attributes that can be directly validated and verified for accuracy. Constraints provide bounds for implementing the functionality, specifying what limitations must be accounted for such as existing systems the solution needs to fit into, project duration, budget, user capabilities, and many other external factors. Requirements should be ranked to establish priority levels across the project.
 
-Source: “29148-2018 - ISO/IEC/IEEE International Standard - Systems and 
+**Source:** “29148-2018 - ISO/IEC/IEEE International Standard - Systems and 
               Software Engineering -- Life Cycle Processes -- Requirements 
               Engineering - IEEE Standard.” Ieee.org, 2018, 
               ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686.
