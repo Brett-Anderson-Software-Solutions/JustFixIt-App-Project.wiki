@@ -51,4 +51,24 @@ Requirements should be necessary to the system to carry out a specific function 
 
 ## Requirements Language Criteria
 
-Requirements should use specific language and should avoid unbounded, vague, general and ambiguous terms. This way verifiability and single interpretation are ensured. Requirements should describe what is needed for a system and should not describe how it will be implemented. Decisions about design or architecture should be left out of requirements specification. The requirements, architecture, and design processes can be revisited throughout the project to ensure they are continually aligned.
+Requirements should use specific language and should avoid unbounded, vague, general and ambiguous terms. This way verifiability and single interpretation are ensured. Requirements should describe what is needed for a system and should not describe how it will be implemented. Decisions about design or architecture should be left out of requirements specification. The requirements, architecture, and design processes can be revisited throughout the project to ensure they are continually aligned. Any assumptions and definitions associated with a requirement should be documented in the requirement's attributes.
+
+**Source:** “29148-2018 - ISO/IEC/IEEE International Standard - Systems and 
+              Software Engineering -- Life Cycle Processes -- Requirements 
+              Engineering - IEEE Standard.” Ieee.org, 2018, 
+              ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686.
+
+
+## Requirements Attributes
+
+Requirements should have the following attributes associated with them. They should have identification such that they can be uniquely identified from others with a number, name, etc. to facilitate tracking of requirements. Requirements should have a version number such that the most current version and history can be tracked and the amount of volatility of the requirement is indicated. They should have an owner who manages status, approves changes, and maintains the requirement. They should have stakeholder priority such that each requirement is ranked within a defined system facilitating trade-offs and balancing of changes later in the project. They should have risk such that values are assigned to each requirement based on factors from syntax and structure to feasibility and attainability. They should have rationale describing the reason why the requirement is necessary in the context of the system, with evidence as applicable. They should have difficulty such that a difficulty value is given to each requirement facilitating cost forecasting and time allocation. They should have a type such that they can be categorized into groups of defined types such as functional, quality or interface requirements facilitating organization, tracking and documentation of requirements.
+
+**Source:** “29148-2018 - ISO/IEC/IEEE International Standard - Systems and 
+              Software Engineering -- Life Cycle Processes -- Requirements 
+              Engineering - IEEE Standard.” Ieee.org, 2018, 
+              ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686.
+
+
+# Sample Requirement Statement
+
+a
