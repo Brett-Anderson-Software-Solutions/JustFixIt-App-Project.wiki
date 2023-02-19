@@ -16,6 +16,8 @@
 
 * Software projects are vulnerable when requirements activities are not done properly
 
+* Requirements should be clear, unambiguous, and quantitative when possible
+
 
 ## Product and Process Requirements
 
@@ -35,3 +37,18 @@ Requirements should be composed using explicit syntax and should include very sp
               Software Engineering -- Life Cycle Processes -- Requirements 
               Engineering - IEEE Standard.” Ieee.org, 2018, 
               ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686.
+
+
+## Characteristics of Individual Requirements
+
+Requirements should be necessary to the system to carry out a specific function so that if the requirement were not present, the system would not be able to perform this function properly. Requirements should include appropriate detail without imposing architecture or design constraints. They should be unambiguous such that they can only be interpreted in one way. They should be complete such that no other information is needed to understand the requirement. They should be singular such that they describe only one aspect or behavior of the system. They should be feasible such that they can be implemented within the established constraints. They should be verifiable such that they can be measured directly or tested in some way. They should be correct such that they are accurate in the context of the whole system. They should be conforming such that they adhere to established standards for structure, style, and content.
+
+**Source:** “29148-2018 - ISO/IEC/IEEE International Standard - Systems and 
+              Software Engineering -- Life Cycle Processes -- Requirements 
+              Engineering - IEEE Standard.” Ieee.org, 2018, 
+              ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686.
+
+
+## Requirements Language Criteria
+
+Requirements should use specific language and should avoid unbounded, vague, general and ambiguous terms. This way verifiability and single interpretation are ensured. Requirements should describe what is needed for a system and should not describe how it will be implemented. Decisions about design or architecture should be left out of requirements specification. The requirements, architecture, and design processes can be revisited throughout the project to ensure they are continually aligned.
