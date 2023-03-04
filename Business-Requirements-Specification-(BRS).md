@@ -95,25 +95,25 @@
   * Employees (Laborers)
 # 5. Preliminary Operational Concept of Proposed System
 ## 5.1 Preliminary Operational Concept
-### a) Operational Policies and Constraints
+* a) Operational Policies and Constraints
   * In accordance with business operational policies, the system will ensure same day communication with clients. The business operates strictly within Southwest Florida, particularly Collier and Lee counties. The platform will inform potential clients on these geographical limits before allowing them to request an estimate or begin communications with the business.
-### b) Description of the Proposed System
+* b) Description of the Proposed System
   * The system will consist of a single-point-of-access platform that showcases products and services offered. The platform will also enable open communication between the business and clients and will be the primary communication method for clients. The system will facilitate opening new projects as clients will be able to request estimates through the platform.
-### c) Modes of System Operation
+* c) Modes of System Operation
   * The system will have the following modes of operation:
     * Discovery - Users will explore products and services offered on the platform.
     * Communication - Users will be able to communicate directly with the business through the platform.
     * Scheduling/Requests - Users can request estimates from the business and request a specific date and time preferred.
-### d) User Classes and Other Involved Personnel
+* d) User Classes and Other Involved Personnel
   * The primary user class will be clients of the business as they will use the platform for discovery, communication, and requests. The owner and supervisors of the business will also use the platform for communication with clients and evaluating estimate requests for scheduling purposes.
-### e) Support Environment
+* e) Support Environment
   * The development firm (I) will provide support throughout employee training for use of the system. The firm will also provide long-term support and maintenance for the system throughout the life of the system.
 ## 5.2 Preliminary Operational Scenarios
-  1. Client Discovery
+1. Client Discovery
   * Potential clients will browse the products and service offered on the platform to see if the company is a good fit for their home improvement project. If the potential client decides to move forward with the company for their project, they can initiate an estimate request through the platform, requesting the business to come to their home and provide a bid for the desired home improvement project. The business owner can then confirm scheduling or respond to their request through the platform.
-  2. Communication Between Business Owner and Client
+2. Communication Between Business Owner and Client
   * A client wants to add painting of the full interior of their home to an ongoing project. The client uses the platform to send a message to the business owner requesting an estimate for this addition to the project. The business owner responds the same day informing the client of a price and updated timeline for the addition to the project. The client responds confirming they would like to move forward with this addition to the project. The business owner sends a confirmation message and updated invoice to the client the same day and adds the addition to the project outline.
-  3. Important Project Updates
+3. Important Project Updates
   * The business underestimated how long a certain portion of the project would take to complete, and now they are running behind schedule. The business owner needs to inform the client of this change to the timeline and potential additional costs. The business owner immediately sends a message to the client via the platform to inform them of this update. The client responds immediately indicating that they would like to terminate the project due to increased costs and timeline. The business owner can now negotiate the price to try to retain the project or confirm the termination and pull any employees from the project site before any unpaid work is performed.
 # 6. Other Preliminary Lifecycle Concepts
 ## 6.1 Preliminary Acquisition Concept
