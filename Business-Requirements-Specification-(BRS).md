@@ -1,6 +1,7 @@
 # Business Requirements Specification (BRS) v1.0 03/04/2023
 ***
 
+
 # Table of Contents
 * 1 [Introduction](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#1-introduction)
 
@@ -49,6 +50,28 @@
   * 5.1 [Preliminary Operational Concept](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#51-preliminary-operational-concept)
 
   * 5.2 [Preliminary Operational Scenarios](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#52-preliminary-operational-scenarios)
+
+
+* 6 [Other Preliminary Lifecycle Concepts](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#6-other-preliminary-lifecycle-concepts)
+
+  * 6.1 [Preliminary Acquisition Concept](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#61-preliminary-acquisition-concept)
+
+  * 6.2 [Preliminary Deployment Concept](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#62-preliminary-deployment-concept)
+
+  * 6.3 [Preliminary Support Concept](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#63-preliminary-support-concept)
+
+  * 6.4 [Preliminary Retirement Concept](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#64-preliminary-retirement-concept)
+
+
+* 7 [Project Constraints](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#7-project-constraints)
+
+
+* 8 [Appendix](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#8-appendix)
+
+  * 8.1 [Acronyms and Abbreviations](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#81-acronyms-and-abbreviations)
+
+
+***
 
 
 
