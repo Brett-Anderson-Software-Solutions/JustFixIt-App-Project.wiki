@@ -113,7 +113,9 @@
 ## 3. Business Overview
   * The owner of the business as well as the site supervisors participate directly in the process of sourcing supplies for the various job sites on a daily basis. There is a constant issue of operations halting due to lack of resources to complete jobs. Therefore, there is a repeated cycle of supervisors constantly going to hardware stores to puchase new supplies rather than sourcing them from the business' inventory.
 ## 4. Definitions 
-  * Not applicable.
+  * Estimate - Planning the job and providing a potential price for the project to a potential client.
+  * Bid - The potential price of the home improvement project.
+  * Project Outline - The complete list of activities to be completed, signifying the project is complete.
 ## 5. Major Stakeholders 
   * The owner would like the system to reduce costs and increase operational efficiency of the business.
   * The site supervisors would like the system to reduce trips to the hardware store and increase job site productivity.
@@ -181,6 +183,4 @@
   * The system needs to be deployed and operational by 2024, therefore simplicity will be key in evaluating solutions as there may not be time to create extensive features. Costs will not play a factor in this project as it is being completed at no cost to the business. The business will need to consider server and other hosting costs for the life of the system (if it is deployed on the web).
 # 8. Appendix
 ## 8.1 Acronyms and Abbreviations
-  * Estimate - Planning the job and providing a potential price for the project to a potential client.
-  * Bid = The potential price of the home improvement project.
-  * Project Outline = The complete list of activities to be completed, signifying the project is complete.
+  * Acronym - definition
