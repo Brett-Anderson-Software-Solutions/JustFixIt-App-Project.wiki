@@ -115,7 +115,8 @@
 
 
 # References
-  * Brad Johnson (Owner) at JustFixIt.
+  * Brad Johnson (Business Owner) at JustFixIt.
+  * All business information was communicated by word of mouth as the business does not possess any official documentation for business policies, procedures, operations or objectives.
 
 
 
@@ -124,7 +125,6 @@
 
 
 # Acronyms and Abbreviations
-  * Acronym - definition
 
 
 
