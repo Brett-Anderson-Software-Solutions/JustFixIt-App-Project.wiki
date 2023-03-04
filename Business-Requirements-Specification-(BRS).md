@@ -7,6 +7,11 @@
 
 
 # Table of Contents
+
+* [List of Figures](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#list-of-figures)
+
+* [List of Tables](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#list-of-tables)
+
 * 1 [Introduction](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#1-introduction)
 
   * 1.1 [Business Purpose](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#1-business-purpose)
