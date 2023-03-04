@@ -2,13 +2,53 @@
 ***
 
 # Table of Contents
-1. [Introduction](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#1-introduction)
+* 1 [Introduction](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#1-introduction)
 
-  1.1. [Business Purpose](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#1-business-purpose)
+  * 1.1 [Business Purpose](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#1-business-purpose)
 
-  1.2. [Business Scope](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#2-business-scope)
+  * 1.2 [Business Scope](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#2-business-scope)
 
-  1.3 
+  * 1.3 [Business Overview](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#3-business-overview)
+
+  * 1.4 [Definitions](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#4-definitions)
+
+  * 1.5 [Major Stakeholders](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#5-major-stakeholders)
+
+
+* 2 [References](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#2-references)
+
+
+* 3 [Business Management Requirements](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#3-business-management-requirements)
+
+  * 3.1 [Business Environment](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#1-business-environment)
+
+  * 3.2 [Mission, Goals, and Objectives](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#2-mission-goals-and-objectives)
+
+  * 3.3 [Business Model](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#3-business-model)
+
+  * 3.4 [Information Environment](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#4-information-environment)
+
+
+* 4 [Business Operational Requirements](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#4-business-operational-requirements)
+
+  * 4.1 [Business Processes](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#1-business-processes)
+
+  * 4.2 [Business Operational Policies and Rules](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#2-business-operational-policies-and-rules)
+
+  * 4.3 [Business Operational Constraints](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#3-business-operational-constraints)
+
+  * 4.4 [Business Operational Modes](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#4-business-operational-modes)
+
+  * 4.5 [Business Operational Quality](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#5-business-operational-quality)
+
+  * 4.6 [Business Structure](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#6-business-structure)
+
+
+* 5 [Preliminary Operational Concept of Proposed System](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#5-preliminary-operational-concept-of-proposed-system)
+
+  * 5.1 [Preliminary Operational Concept](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#51-preliminary-operational-concept)
+
+  * 5.2 [Preliminary Operational Scenarios](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#52-preliminary-operational-scenarios)
 
 
 
