@@ -2,11 +2,11 @@
 ***
 
 # Table of Contents
-1 [Introduction](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#1-introduction)
+1. [Introduction](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#1-introduction)
 
-  1.1 [Business Purpose](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#1-business-purpose)
+  1.1. [Business Purpose](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#1-business-purpose)
 
-  1.2 [Business Scope](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#2-business-scope)
+  1.2. [Business Scope](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/Business-Requirements-Specification-(BRS)#2-business-scope)
 
   1.3 
 
