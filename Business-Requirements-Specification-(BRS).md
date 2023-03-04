@@ -95,18 +95,18 @@
   * Employees (Laborers)
 # 5. Preliminary Operational Concept of Proposed System
 ## 5.1 Preliminary Operational Concept
-* a) Operational Policies and Constraints
+* Operational Policies and Constraints
   * In accordance with business operational policies, the system will ensure same day communication with clients. The business operates strictly within Southwest Florida, particularly Collier and Lee counties. The platform will inform potential clients on these geographical limits before allowing them to request an estimate or begin communications with the business.
-* b) Description of the Proposed System
+* Description of the Proposed System
   * The system will consist of a single-point-of-access platform that showcases products and services offered. The platform will also enable open communication between the business and clients and will be the primary communication method for clients. The system will facilitate opening new projects as clients will be able to request estimates through the platform.
-* c) Modes of System Operation
+* Modes of System Operation
   * The system will have the following modes of operation:
     * Discovery - Users will explore products and services offered on the platform.
     * Communication - Users will be able to communicate directly with the business through the platform.
     * Scheduling/Requests - Users can request estimates from the business and request a specific date and time preferred.
-* d) User Classes and Other Involved Personnel
+* User Classes and Other Involved Personnel
   * The primary user class will be clients of the business as they will use the platform for discovery, communication, and requests. The owner and supervisors of the business will also use the platform for communication with clients and evaluating estimate requests for scheduling purposes.
-* e) Support Environment
+* Support Environment
   * The development firm (I) will provide support throughout employee training for use of the system. The firm will also provide long-term support and maintenance for the system throughout the life of the system.
 ## 5.2 Preliminary Operational Scenarios
 1. Client Discovery
