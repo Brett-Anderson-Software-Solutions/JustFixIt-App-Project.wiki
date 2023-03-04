@@ -1,4 +1,4 @@
-                                                    Business Requirements Specification (BRS)
+<p style="text-align: center;">Centered text</p>
 
 ***
 
