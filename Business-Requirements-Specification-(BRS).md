@@ -1,6 +1,9 @@
 # Business Requirements Specification (BRS) v1.0 03/04/2023
 ***
 
+# Table of Contents
+
+
 
 # 1. Introduction
 ## 1. Business purpose
