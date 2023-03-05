@@ -132,6 +132,44 @@
 
 
 
+# System Definition
+
+
+## System Requirements
+* The system will provide a single point-of-access messaging platform to enable clients (current or new) to communicate directly with the business owner and receive a response within 24 hours.
+
+* The system will display available products and services for clients to browse.
+
+* The system will allow clients (current or new) to submit an estimate request and receive a response from the business owner within 24 hours.
+
+* The system will allow all users to create an account and log in to maintain their communication history.
+
+* The system will display photos of previous projects completed by JustFixIt to enable potential clients to see the quality of their work.
+
+
+## System Objectives
+The proposed system aims to automate business operations for JustFixIt from presentation of products and services to communicating with clients. The system will save the business time and resources by centralizing the primary operations of the business on a single platform. Through this single platform, clients (current and new) can browse available products and services of the business and can reach out directly to the business owner if they are interested in pursuing a project. The business owner can then use the same platform to respond to any requests or messages from clients, effectively keeping all the work in one place. This will help to avoid miscommunications with clients as well as communications getting lost in transit. This will greatly improve the organization and efficiency of all communications within the business. 
+
+
+## Target Environment
+The system will operate within the day-to-day operations of the business, being used as the primary communication tool between the business and clients. The business owner and supervisors will work directly with the system to respond to client concerns and requests throughout the day. Clients will work with the system directly to discover products and services and request services from the business. The platform will be able to be accessed from anywhere.
+
+
+## Constraints
+* The system needs to be deployed and operational by 2024.
+* The system must be able to be accessed from anywhere at any time.
+* The system will need to be available at all times.
+
+
+## Assumptions
+* 
+
+
+
+***
+
+
+
 # 1 Introduction
 ## 1.1 Business Purpose
   * JustFixIt is a residential remodeling company local to Southwest Florida. The business consistently has multiple jobs at different stages happening simultaneously. Due to this, the business has much of its resources spread among various job sites, trailers, a central shop, etc. at any given time. Typically, when supplies are requested on a job site, the site supervisor makes a trip to the nearest hardware store to pick up these supplies. Most of the new supplies being purchased on a daily basis are readily available within the company's inventory, yet there is currently no available method for employees to check the company's inventory from a single point of access. This causes much of the available inventory to get "buried" or become lost or forgotten, therefore causing these in-house supplies to not be completely consumed. This reduces efficiency and increase costs. The business needs a central, single point of access inventory management system to reduce operating costs, increase efficiency of supply usage, and increase overall operational productivity.
@@ -201,4 +239,4 @@
 ## 5.4 Preliminary Retirement Concept
   * The system will be removed from the production environment when the development firm can no longer support the system or the business requires new methods of attracting business or communicating with customers. The development firm will handle retiring the system by removing access to it from the business slowly as temporary solutions are put in place to replace it.
 # 6 Project Constraints
-  * The system needs to be deployed and operational by 2024, therefore simplicity will be key in evaluating solutions as there may not be time to create extensive features. Costs will not play a factor in this project as it is being completed at no cost to the business. The business will need to consider server and other hosting costs for the life of the system (if it is deployed on the web).
+  * The system needs to be deployed and operational by 2024, therefore simplicity will be key in evaluating solutions as there may not be time to create extensive features. Costs of system development will not play a factor in this project as it is being completed at no cost to the business. The business will need to consider server and other hosting costs for the life of the system (if it is deployed on the web).
