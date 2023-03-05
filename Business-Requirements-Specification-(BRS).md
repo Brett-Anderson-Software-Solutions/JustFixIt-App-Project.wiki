@@ -139,6 +139,7 @@
 * The system will provide a single point-of-access messaging platform to enable clients (current or new) to communicate directly with the business owner and receive a response within 24 hours.
 
 * The system will display available products and services for clients to browse.
+![Wireframe Products and Services](https://user-images.githubusercontent.com/67702118/222939036-e5322f5f-d10e-4254-984a-65a5947d0c2c.png)
 
 * The system will allow clients (current or new) to submit an estimate request and receive a response from the business owner within 24 hours.
 
@@ -162,7 +163,16 @@ The system will operate within the day-to-day operations of the business, being 
 
 
 ## Assumptions
-* 
+* People that have purchased smartphones, laptops, or tablets are capable and intending to use them to communicate and look at products and services online.
+* Typical day-to-day operations and existing projects will not be affected by a possible recession in the near future.
+* The average age of clients or the targeted age group will not change in the near future.
+* The amount of ongoing projects will continue to grow, requiring more extensive communication efforts.
+* The business will grow substantially in the wake of Hurricane Ian as restoration needs are extensive in Southwest Florida.
+
+
+## Nonfunctional Requirements
+* The system will deliver requests and messages within 5 minutes.
+* The system will load content for a page within 1 second.
 
 
 
