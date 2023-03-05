@@ -84,7 +84,9 @@
 
 # List of Figures
 
-* Figure 1: aaaaaaa
+* Figure 1 - Potential products and services page design of the proposed system.
+* Figure 2 - Potential estimate request form design of the proposed system.
+* Figure 3 - Potential home page design of the proposed system.
 
 
 
@@ -93,8 +95,6 @@
 
 
 # List of Tables
-
-* Table 1: aaaaaaaaaaaa
 
 
 
@@ -205,10 +205,10 @@ The system will operate within the day-to-day operations of the business, being 
 ## 1.3 Business Overview
   * The owner of the business as well as the site supervisors participate directly in the process of sourcing supplies for the various job sites on a daily basis. There is a constant issue of operations halting due to lack of resources to complete jobs. Therefore, there is a repeated cycle of supervisors constantly going to hardware stores to puchase new supplies rather than sourcing them from the business' inventory.
 ## 1.4 Major Stakeholders 
-  * The owner would like the system to reduce costs and increase operational efficiency of the business.
+  * The business owner would like the system to reduce costs and increase operational efficiency of the business.
   * The site supervisors would like the system to reduce miscommunications and increase job site productivity.
   * The employees would like the system to be simple and efficient to use.
-  * The clients would like the system to improve response times for communications with the business.
+  * The clients (current and new) would like the system to improve response times for communications with the business.
 # 2 Business Management Requirements
 ## 2.1 Business Environment
   * The nature of the business is influenced by state and local laws and building codes that regulate the construction industry including the Florida Building Code.
@@ -220,17 +220,17 @@ The system will operate within the day-to-day operations of the business, being 
   * A single point of access database will store all conversations between the business and clients as well as products and services data.
 # 3 Business Operational Requirements
 ## 3.1 Business Processes
-  * Bidding potential jobs.
-  * Job preparation.
-  * Completing the job.
-  * Generating invoices for completed jobs.
+  * Bidding potential jobs - This involves the business owner or a supervisor going to a client's home to provide a bid for a potential project.
+  * Job preparation - This involves acquiring necessary supplies and readying the job site for a new project to begin.
+  * Completing the job - This involves completing the actual work involved in the project.
+  * Generating invoices for completed jobs - This involves requesting payment from clients for completed services.
 ## 3.2 Business Operational Policies and Rules
-  * This business does not have a policies and procedures manual as it is a small, local business.
+  * This business does not have a documented policies and procedures manual as it is a small, local business.
 ## 3.3 Business Operational Constraints
 ## 3.4 Business Operational Modes
 ## 3.5 Business Operational Quality
 ## 3.6 Business Structure
-  * Owner
+  * Business Owner
   * Supervisor
   * Site supervisors
   * Employees (Laborers)
