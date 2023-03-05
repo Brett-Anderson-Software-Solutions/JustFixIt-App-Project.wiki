@@ -117,6 +117,8 @@
 # References
   * Brad Johnson (Business Owner) at JustFixIt.
   * All business information was communicated by word of mouth as the business does not possess any official documentation for business policies, procedures, operations or objectives.
+  * External References:
+    * Florida Building Code Online. (n.d.). Retrieved March 4, 2023, from https://www.floridabuilding.org/bc/bc_default.aspx 
 
 
 
@@ -141,11 +143,23 @@
 * The system will display available products and services for clients to browse.
 
 ![Wireframe Products and Services](https://user-images.githubusercontent.com/67702118/222939036-e5322f5f-d10e-4254-984a-65a5947d0c2c.png)
-Figure 1 - Potential Products and Services page design of the proposed system.
+
+Figure 1 - Potential products and services page design of the proposed system.
+
 
 * The system will allow clients (current or new) to submit an estimate request and receive a response from the business owner within 24 hours.
 
+![Wireframe Estimate Request](https://user-images.githubusercontent.com/67702118/222939145-9520ac1b-0d79-44d3-9556-c47225ab096e.png)
+
+Figure 2 - Potential estimate request form design of the proposed system.
+
+
 * The system will allow all users to create an account and log in to maintain their communication history.
+
+![Wireframe Home Page](https://user-images.githubusercontent.com/67702118/222939282-c0c0097d-7dae-44d1-99a1-581d2a31cba8.png)
+
+Figure 3 - Potential home page design of the proposed system.
+
 
 * The system will display photos of previous projects completed by JustFixIt to enable potential clients to see the quality of their work.
 
@@ -175,6 +189,7 @@ The system will operate within the day-to-day operations of the business, being 
 ## Nonfunctional Requirements
 * The system will deliver requests and messages within 5 minutes.
 * The system will load content for a page within 1 second.
+* The system will not go offline for more than 5 minutes at any time.
 
 
 
@@ -191,18 +206,18 @@ The system will operate within the day-to-day operations of the business, being 
   * The owner of the business as well as the site supervisors participate directly in the process of sourcing supplies for the various job sites on a daily basis. There is a constant issue of operations halting due to lack of resources to complete jobs. Therefore, there is a repeated cycle of supervisors constantly going to hardware stores to puchase new supplies rather than sourcing them from the business' inventory.
 ## 1.4 Major Stakeholders 
   * The owner would like the system to reduce costs and increase operational efficiency of the business.
-  * The site supervisors would like the system to reduce trips to the hardware store and increase job site productivity.
+  * The site supervisors would like the system to reduce miscommunications and increase job site productivity.
   * The employees would like the system to be simple and efficient to use.
+  * The clients would like the system to improve response times for communications with the business.
 # 2 Business Management Requirements
 ## 2.1 Business Environment
-  * The nature of the business is influenced by state and local laws and building codes that regulate the construction industry.
-  * https://www.floridabuilding.org/bc/bc_default.aspx
+  * The nature of the business is influenced by state and local laws and building codes that regulate the construction industry including the Florida Building Code.
 ## 2.2 Mission, Goals, and Objectives
   * The proposed system will reduce supply costs and increase operational efficiency on job sites. The system will also improve productivity of the site supervisors as they will spend less time going to hardware stores to purchase supplies.
 ## 2.3 Business Model
   * Better planning from the start of each job and throughout the duration of the project until completion, performed by the supervisors using the inventory management system. This will ensure in-house supplies are used first and used to completion before purchasing new supplies. Employees will use the system to identify what supplies they have readily available around them and to log locations and amounts used of materials when storing them.
 ## 2.4 Information Environment
-  * A single point of access database will store all company inventory data.
+  * A single point of access database will store all conversations between the business and clients as well as products and services data.
 # 3 Business Operational Requirements
 ## 3.1 Business Processes
   * Bidding potential jobs.
