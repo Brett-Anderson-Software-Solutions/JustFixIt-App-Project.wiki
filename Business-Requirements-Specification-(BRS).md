@@ -139,7 +139,9 @@
 * The system will provide a single point-of-access messaging platform to enable clients (current or new) to communicate directly with the business owner and receive a response within 24 hours.
 
 * The system will display available products and services for clients to browse.
+
 ![Wireframe Products and Services](https://user-images.githubusercontent.com/67702118/222939036-e5322f5f-d10e-4254-984a-65a5947d0c2c.png)
+Figure 1 - Potential Products and Services page design of the proposed system.
 
 * The system will allow clients (current or new) to submit an estimate request and receive a response from the business owner within 24 hours.
 
