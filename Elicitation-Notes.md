@@ -32,3 +32,6 @@ A great way to identify stakeholders for a software project is to start by think
 * **Organizational Environment** is the overall business culture and political structure of the organization. New systems should not force unwanted changes on an organization or its processes.
 
 
+## User Characteristics for JustFixIt Website
+
+[User Characteristics](https://github.com/Brett-Anderson-Software-Solutions/JustFixIt-App-Project/wiki/User-Characteristics)
